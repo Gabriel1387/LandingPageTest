@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Central de Monitoramento</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0a0a0a;
+    color:white;
+}
+
+header{
+    background:#111;
+    padding:15px;
+    text-align:center;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
+    gap:6px;
+    padding:6px;
+}
+
+.camera{
+    position:relative;
+    background:black;
+    border:2px solid #111;
+}
+
+.camera iframe{
+    width:100%;
+    height:300px;
+    border:none;
+}
+
+.label{
+    position:absolute;
+    bottom:10px;
+    left:10px;
+    background:rgba(0,0,0,0.7);
+    padding:5px 10px;
+    border-radius:5px;
+    font-size:14px;
+}
+
+.live{
+    color:#00ff4c;
+    font-weight:bold;
+}
+
+.fullscreen{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:rgba(0,0,0,0.7);
+    border:none;
+    color:white;
+    padding:5px 10px;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+.fullscreen:hover{
+    background:#333;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>📹 CENTRAL DE MONITORAMENTO</header>
+
+<div class="grid">
+
+<div class="camera">
+<button class="fullscreen" onclick="abrirTela(this)">⛶</button>
+<iframe src="https://www.skylinewebcams.com/en/webcam/brasil/rio-de-janeiro/rio-de-janeiro/panorama.html"></iframe>
+<div class="label">Panorama RJ <span class="live">● LIVE</span></div>
+</div>
+
+<div class="camera">
+<button class="fullscreen" onclick="abrirTela(this)">⛶</button>
+<iframe src="https://www.skylinewebcams.com/en/webcam/brasil/rio-de-janeiro/rio-de-janeiro/copacabana.html"></iframe>
+<div class="label">Copacabana <span class="live">● LIVE</span></div>
+</div>
+
+<div class="camera">
+<button class="fullscreen" onclick="abrirTela(this)">⛶</button>
+<iframe src="https://www.skylinewebcams.com/en/webcam/brasil/rio-de-janeiro/rio-de-janeiro/praia-de-sao-conrado.html"></iframe>
+<div class="label">São Conrado <span class="live">● LIVE</span></div>
+</div>
+
+<div class="camera">
+<button class="fullscreen" onclick="abrirTela(this)">⛶</button>
+<iframe src="https://www.youtube.com/watch?v=qXJ3IRVHoNg"></iframe>
+<div class="label">Mirante Corcovado <span class="live">● LIVE</span></div>
+</div>
+
+</div>
+
+<script>
+
+function abrirTela(botao){
+
+let camera = botao.parentElement;
+
+if (!document.fullscreenElement){
+    camera.requestFullscreen();
+}else{
+    document.exitFullscreen();
+}
+
+}
+
+</script>
+
+</body>
+</html>
