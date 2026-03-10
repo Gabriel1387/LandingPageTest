@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Monitoramento de Câmeras</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}
+
+h1{
+    margin:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.camera{
+    background:#1e293b;
+    padding:10px;
+    border-radius:10px;
+}
+
+iframe{
+    width:100%;
+    height:300px;
+    border:none;
+    border-radius:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>📹 Monitoramento de Câmeras - Rio de Janeiro</h1>
+
+<div class="grid">
+
+<div class="camera">
+<h3>Panorama Rio de Janeiro</h3>
+<iframe src="https://www.skylinewebcams.com/en/webcam/brasil/rio-de-janeiro/rio-de-janeiro/panorama.html"></iframe>
+</div>
+
+<div class="camera">
+<h3>Copacabana</h3>
+<iframe src="https://www.skylinewebcams.com/en/webcam/brasil/rio-de-janeiro/rio-de-janeiro/copacabana.html"></iframe>
+</div>
+
+<div class="camera">
+<h3>Praia de São Conrado</h3>
+<iframe src="https://www.skylinewebcams.com/en/webcam/brasil/rio-de-janeiro/rio-de-janeiro/praia-de-sao-conrado.html"></iframe>
+</div>
+
+</div>
+
+</body>
+</html>
